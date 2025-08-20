@@ -26,8 +26,16 @@
     color: white;
     padding: 10px;
     width: 100%;
+    border-radius: 20px;
 }
 .desativa{
     display: none
     ;
+}
+.texto{
+    background-color: beige;
+}
+.alternar{
+    background-color: beige;
+    border-radius: 20px;
 }

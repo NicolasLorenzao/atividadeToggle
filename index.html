@@ -8,21 +8,34 @@
 </head>
 <body>
     <main class="cartoes" id="cartoes">
-        <article class="cartao">
-            <img src="https://curitibacult.com.br/wp-content/uploads/2020/02/buraco-do-padre-ponta-grossa-1024x768.jpg" alt="Uma imagem por dentro do ponto turístico Buraco do Padre, em Ponta Grossa">
+        <article class="cartao" id="cartao1" >
+            
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSUmpKbRApXSURahZuYXxQAr75mlV9Cdg_9VQ&s" alt=Uma imagem por dentro do ponto turístico Buraco do Padre, em Ponta Grossa">
             <div class="texto">
                 <h3>Buraco do Padre</h3>
                 <p>Um excelente local turístico.</p>
                 <button>Saiba mais</button>
             </div>
         </article>
+        <article class="cartao" id="cartao2" style="display: none;">
+            <img src=  "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQAGiaLEWZ48NfuPIepdjE6bhvYhNDiofOqfA&s" alt = "Um dos pontos turísticos mais famosos do mundo">
+            <div class="texto">
+                <h3>Torre Eiffel</h3>
+                <p>Um excelente ponto para visitar</p>
+                <button>Saiba mais</button>
+            </div>
+        </article>
     </main>
-    <button class="alternar" onclick="esconder()">Alternar</button>
+    <button class="alternar" onclick="alternarCartoes()">Alternar</button>
     <script>
-        function esconder(){
-            var elemento = document.getElementById("cartoes");
-            elemento.classList.toggle("desativa");
-        }
+      
+            var indiceAtual = 0;
+            var totalCartoes = 6;
+            function alt() {
+                document.getElementById("cartao" + indiceAtual).classList.toggle("hidden");
+                indiceAtual = (indiceAtual + 1) % totalCartoes;
+                document.getElementById("cartao" + indiceAtual).classList.toggle("hidden");
+            }
     </script>
 </body>
 </html>
